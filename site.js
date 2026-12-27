@@ -1,30 +1,24 @@
-const videoFile = "";
 const checkout = {1:"",3:"",6:""};
 const legal = {};
 const $ = selector => document.querySelector(selector);
-const video = $("video");
+const video = $("vturb-smartplayer");
 const overlay = $("#abandonOverlay");
 function popup(show) {
   overlay.classList.toggle("abp-open",show);
   overlay.setAttribute("aria-hidden",String(!show));
   if(show) {
-    video.pause();
+    video.pause?.();
     $("#abandonContinue").focus();
   }
 }
 function resume(){
   popup(false);
   video.scrollIntoView({block:"center"});
-  if(videoFile) video.play().catch(()=>video.controls=true);
-  else { $("#notice p").textContent="Video unavailable in this preview."; $("#notice").showModal(); }
+  video.play?.()?.catch?.(()=>video.focus());
 }
-if(videoFile) {
-  video.src=videoFile;
-  video.controls=true;
-  $("#cover").hidden=true;
-  video.onpause=()=>{if(!video.ended) popup(true)};
-}
-$("#cover").onclick=resume;
+video.addEventListener("video:pause",()=>{
+  if(!overlay.classList.contains("abp-open")) popup(true);
+});
 $("#abandonContinue").onclick=$("#abandonMini").onclick=resume;
 $("#abandonClose").onclick=()=>popup(false);
 document.addEventListener("keydown",event=>{if(event.key==="Escape")popup(false)});
