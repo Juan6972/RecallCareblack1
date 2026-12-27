@@ -28,3 +28,28 @@
   .rc-intro {display:grid;grid-template-columns:minmax(0,680px) 368px;gap:40px;align-items:center;justify-content:center}
   .rc-intro .rc-topics {margin:0}
 }
+
+/* The shared .flt layout puts children side by side by default. */
+@media(max-width:959px){
+  section.rc-intro {display:block}
+  .rc-story,.rc-topics li {min-width:0;overflow-wrap:anywhere}
+  .rc-intro .rc-highlight {padding:18px;margin:24px 0}
+}
+@media(max-width:767px){
+  .s2bx .s2bxrgt,.s2bx .fv-shipbx {max-width:100%;min-width:0;box-sizing:border-box}
+  .s2bx .fv-shipbx {padding:0 10px 10px}
+  .s2bx .fv-ship b {white-space:normal;font-size:21px}
+  .s2bx .fv-ship {gap:10px;padding-inline:0}
+  #fv-sticky .fvs-title {white-space:normal;font-size:16px;line-height:1.15}
+  #fv-sticky .fvs-x::before,#abandonClose::before {content:"";position:absolute;inset:-9px}
+  #abandonOverlay .abp-read,footer .ftrlist a {display:inline-flex;align-items:center;min-height:44px}
+  footer .ftrtxt3,footer .ftrtxt {font-size:14px;line-height:1.5}
+  .ui-accordion-header span {overflow-wrap:anywhere}
+}
+@media(max-width:389px){
+  #fv-sticky .fvs-img {display:none}
+}
+@media(max-height:500px){
+  #fv-sticky .fvs-sub,#fv-sticky .fvs-eye,#fv-sticky .fvs-img {display:none}
+  #abandonOverlay .abp-frame {max-height:96dvh;overflow-y:auto}
+}
