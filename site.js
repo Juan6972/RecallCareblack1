@@ -1,4 +1,3 @@
-const checkout = {1:"",3:"",6:""};
 const legal = {};
 const $ = selector => document.querySelector(selector);
 const video = $("vturb-smartplayer");
@@ -37,12 +36,12 @@ for(const button of document.querySelectorAll(".ui-accordion-header")){
     if(["Enter"," "].includes(e.key)){e.preventDefault();button.click()}
   };
 }
-for(const link of document.querySelectorAll("[data-pack],[data-legal]")){
-  const url=checkout[link.dataset.pack] || legal[link.dataset.legal];
+for(const link of document.querySelectorAll("[data-legal]")){
+  const url=legal[link.dataset.legal];
   if(url) link.href=url;
   else link.onclick=e=>{
     e.preventDefault();
-    $("#notice p").textContent=link.dataset.pack?"Checkout is unavailable in this preview.":"This document is unavailable in this preview.";
+    $("#notice p").textContent="This document is unavailable in this preview.";
     $("#notice").showModal();
   };
 }
