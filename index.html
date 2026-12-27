@@ -1,5 +1,5 @@
 
-<html class="onsite" lang="en-US">
+<html class="onsite" data-before-pitch lang="en-US">
 <head>
 <meta content="noindex" name="robots"/>
 <meta content="noindex" name="googlebot"/>
@@ -76,7 +76,9 @@
 <link href="assets/non-compliance/vsl/css/fv-1104.css" rel="stylesheet"/>
 <style>.important-note{margin-left:auto;margin-right:auto;}</style>
 <style>.fv-vid-m{display:none}html.fv-phone .fv-vid-d{display:none}html.fv-phone .fv-vid-m{display:block}</style>
-<style>.fv-offer{display:block}.fv-ai-note{margin:8px auto 0;max-width:912px;text-align:center;font-size:13px;line-height:18px;color:#5b6468}</style>
+<style>html[data-before-pitch] :is([data-fv-offer], [data-pitch-only], #fv-sticky, #fv-sticky-tab) {display:none!important}
+html[data-before-pitch] footer .ftrbx {justify-content:center}
+.fv-ai-note{margin:8px auto 0;max-width:912px;text-align:center;font-size:13px;line-height:18px;color:#5b6468}</style>
 <style>
 #fv-sticky{position:fixed;left:0;right:0;bottom:0;z-index:99990;background:linear-gradient(180deg,#467673 0%,#2f5452 100%);color:#fff;
   border-top:3px solid #fee37c;box-shadow:0 -6px 22px rgba(12,30,29,.3);font-family:"Open Sans",Arial,Helvetica,sans-serif;
@@ -574,24 +576,24 @@ body.fvs-on{padding-bottom:96px!important}
 <footer class="flt">
 <div class="container pad1">
 <div class="ftrbx">
-<div class="fv-ftrlogos"><img alt="RecallCare" src="assets/recallcare/logo.webp" width="180"/></div>
+<div data-pitch-only class="fv-ftrlogos"><img alt="RecallCare" src="assets/recallcare/logo.webp" width="180"/></div>
 <div class="rgt">
 <ul class="ftrlist dsplay">
 <li><a href="https://bg.recallcare.store/privacy.html">Privacy</a></li>
 <li><a href="https://bg.recallcare.store/terms.html">Terms</a></li>
 
 <li><a href="https://bg.recallcare.store/disclaimer.html">Disclaimer</a></li>
-<li><a href="https://bg.recallcare.store/shipping.html">Shipping</a></li>
-<li><a href="https://bg.recallcare.store/refund.html">Refunds</a></li>
+<li data-pitch-only><a href="https://bg.recallcare.store/shipping.html">Shipping</a></li>
+<li data-pitch-only><a href="https://bg.recallcare.store/refund.html">Refunds</a></li>
 <li><a href="https://bg.recallcare.store/contact.html">Support</a></li>
 </ul>
 </div>
 </div>
 
-<p class="ftrtxt3">Free shipping applies to U.S. orders of three or six bottles. International shipping fees apply. See our <a href="https://bg.recallcare.store/shipping.html">shipping policy</a>.</p>
+<p data-pitch-only class="ftrtxt3">Free shipping applies to U.S. orders of three or six bottles. International shipping fees apply. See our <a href="https://bg.recallcare.store/shipping.html">shipping policy</a>.</p>
 <p class="ftrtxt3">This site provides general information and does not replace professional medical advice, diagnosis, or treatment. Talk to a healthcare professional before starting a new diet, exercise program, or supplement, or changing any medication.</p>
 <p class="ftrtxt3">The people pictured are models, not actual customers. Individual results may vary.</p>
-<p class="ftrtxt">Copyright © 2026 RecallCare. All Rights Reserved.</p>
+<p data-pitch-only class="ftrtxt">Copyright © 2026 RecallCare. All Rights Reserved.</p>
 <p class="ds-fda" style="max-width:900px;margin:14px auto 0;padding:0 16px;text-align:center;font-size:13px;line-height:1.5;opacity:.85">This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
 </div>
 </footer>
@@ -636,5 +638,5 @@ body.fvs-on{padding-bottom:96px!important}
 #notice button{background:#ffda0a;padding:12px 30px;border:0;border-radius:6px;cursor:pointer;margin-top:20px;font-weight:bold}
 </style>
 <dialog id="notice"><form method="dialog"><p>Video unavailable in this preview.</p><button>OK</button></form></dialog>
-<script src="sticky.js"></script><script src="site.js"></script></body>
+<script src="pitch.js"></script><script src="sticky.js"></script><script src="site.js"></script></body>
 </html>

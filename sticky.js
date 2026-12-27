@@ -2,7 +2,7 @@
 /* Sticky offer bar. Shows when the hidden offer ([data-fv-offer]) is visible, steps aside while a package box is on screen. No libraries. */
 (function () {
   function init() {
-    var bar = document.getElementById('fv-sticky'), tab = document.getElementById('fv-sticky-tab'), gate = document.querySelector('[data-fv-offer]');
+    var bar = document.getElementById('fv-sticky'), tab = document.getElementById('fv-sticky-tab');
     if (!bar || !tab) return;
     var open = false, minimised = false, overPkg = false, top = false;
     var player = document.querySelector('.video-box') || document.querySelector('[id^=vidalytics_embed_]');
@@ -21,11 +21,13 @@
       if (showTab) raise(tab); else lower(tab);
       document.body.classList.toggle('fvs-on', showBar && !top);
     }
-    function visible() { return !gate || (getComputedStyle(gate).display !== 'none' && gate.offsetHeight > 0); }
-    function check() { if (!open && visible()) { open = true; render(); clearInterval(poll); if (mo) mo.disconnect(); } }
-    var mo = null, poll = setInterval(check, 500);
-    if (gate && window.MutationObserver) { mo = new MutationObserver(check); mo.observe(gate, { attributes: true, attributeFilter: ['style', 'class'] }); mo.observe(document.head, { childList: true }); }
-    check();
+    function unlock() {
+      open = true;
+      render();
+    }
+    if (document.documentElement.hasAttribute('data-before-pitch')) {
+      document.addEventListener('offer:ready', unlock, {once:true});
+    } else unlock();
     /* step aside while any package box is on screen */
     if (window.IntersectionObserver && pkgs.length) {
       var seen = {};
