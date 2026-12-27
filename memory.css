@@ -1,4 +1,4 @@
-.rc-intro,.rc-formula {
+.rc-intro {
   box-sizing:border-box;
   width:100%;
   text-align:center;
@@ -11,31 +11,10 @@
 .rc-intro h2 {margin:14px 0 24px;font:800 clamp(32px,5vw,48px)/1.16 "Fira Sans Condensed",sans-serif;color:white;text-wrap:balance}
 .rc-intro h2 span {color:#fee37c}
 .rc-intro .rc-highlight {margin:36px 0 28px;padding:24px 28px;background:#ffffff0d;border-left:4px solid #fee37c;font-weight:600;font-style:italic}
-.rc-intro p,.rc-formula p {max-width:760px;margin:16px auto 0}
-.rc-formula {background:#f3f7f6;color:#163836}
-.rc-formula ul {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:20px;
-  max-width:1000px;
-  margin:30px auto;
-  list-style:none;
-  padding:0;
-}
-.rc-formula li {
-  background:white;
-  border-radius:14px;
-  box-shadow:0 3px 14px #14393612;
-  padding:16px;
-  font-weight:700;
-  overflow-wrap:anywhere;
-}
-.rc-formula img {display:block;width:100%;height:clamp(100px,12vw,150px);object-fit:contain;margin-bottom:12px}
+.rc-intro p {max-width:760px;margin:16px auto 0}
 #accordion a,.fv-mbg-text a {color:inherit;text-decoration:underline}
 @media(max-width:680px){
-  .rc-formula ul {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .rc-formula li {font-size:15px;line-height:1.35;padding:9px}
-  .rc-intro p,.rc-formula p {font-size:16px}
+  .rc-intro p {font-size:16px}
 }
 .rc-topics {margin:28px auto 0;padding:24px 12px;border-radius:16px;background:#17201f;text-align:center}
 .rc-topics h3 {color:#fee37c;font:500 17px/1.4 "Open Sans",sans-serif}
