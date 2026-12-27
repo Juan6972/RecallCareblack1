@@ -5,8 +5,12 @@
   padding:clamp(32px,5vw,64px) 18px;
   font: 18px/1.55 "Open Sans",sans-serif;
 }
-.rc-intro {background:#396d69;color:white}
-.rc-intro h2 {font:800 clamp(28px,4vw,40px)/1.12 "Fira Sans Condensed",sans-serif;color:#fee37c}
+.rc-intro {background:#426c69;color:white;text-align:left}
+.rc-story {max-width:680px;margin:auto}
+.rc-kicker {font-size:15px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.rc-intro h2 {margin:14px 0 24px;font:800 clamp(32px,5vw,48px)/1.16 "Fira Sans Condensed",sans-serif;color:white;text-wrap:balance}
+.rc-intro h2 span {color:#fee37c}
+.rc-intro .rc-highlight {margin:36px 0 28px;padding:24px 28px;background:#ffffff0d;border-left:4px solid #fee37c;font-weight:600;font-style:italic}
 .rc-intro p,.rc-formula p {max-width:760px;margin:16px auto 0}
 .rc-formula {background:#f3f7f6;color:#163836}
 .rc-formula ul {
