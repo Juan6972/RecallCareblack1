@@ -37,3 +37,7 @@
   .rc-formula li {font-size:15px;line-height:1.35;padding:9px}
   .rc-intro p,.rc-formula p {font-size:16px}
 }
+.rc-topics {margin:28px auto 0;padding:24px 12px;border-radius:16px;background:#17201f;text-align:center}
+.rc-topics h3 {color:#fee37c;font:500 17px/1.4 "Open Sans",sans-serif}
+.rc-topics ul {display:grid;justify-items:center;gap:9px;list-style:none;padding:0;margin:16px 0 0}
+.rc-topics li {padding:5px 14px;border:1px solid #477574;border-radius:24px;background:#394948;color:white;font:400 14px/1.35 "Open Sans",sans-serif;text-wrap:balance}
